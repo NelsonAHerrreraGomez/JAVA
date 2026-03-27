@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficina de Carros - Frontend</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center">Oficina de Carros - Teste de Endpoints</h1>
+        <nav class="nav nav-tabs" id="nav-tab" role="tablist">
+            <button class="nav-link active" id="clientes-tab" data-bs-toggle="tab" data-bs-target="#clientes" type="button" role="tab">Clientes</button>
+            <button class="nav-link" id="veiculos-tab" data-bs-toggle="tab" data-bs-target="#veiculos" type="button" role="tab">Veículos</button>
+            <button class="nav-link" id="servicos-tab" data-bs-toggle="tab" data-bs-target="#servicos" type="button" role="tab">Serviços</button>
+            <button class="nav-link" id="agendamentos-tab" data-bs-toggle="tab" data-bs-target="#agendamentos" type="button" role="tab">Agendamentos</button>
+        </nav>
+        <div class="tab-content" id="nav-tabContent">
+            <div class="tab-pane fade show active" id="clientes" role="tabpanel">
+                <h3>Clientes</h3>
+                <button class="btn btn-primary mb-3" onclick="loadClientes()">Carregar Clientes</button>
+                <button class="btn btn-success mb-3" onclick="showCreateForm('clientes')">Criar Cliente</button>
+                <ul id="clientes-list" class="list-group"></ul>
+            </div>
